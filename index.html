@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harun Afrith - Port-folio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <div class="loader-text">Loading...</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">HARUN AFRITH K</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#certifications" class="nav-link">Certifications</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <i data-lucide="menu"></i>
+            </div>
+            <div class="theme-toggle" id="theme-toggle">
+                <i data-lucide="sun" class="sun-icon"></i>
+                <i data-lucide="moon" class="moon-icon"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="highlight" id="typewriter">Harun Afrith</span>
+                    </h1><br>
+                    <p class="hero-subtitle">Hii I'm Frontend Developer</p>
+                    <p class="hero-description">
+                        Enthusiastic and self-driven B.Tech (IT) graduate, Class of 2025, with hands-on
+                        experience in building responsive, user-friendly interfaces using HTML, CSS, JavaScript,
+                        and React. Actively seeking a frontend developer role where I can apply my skills, learn
+                        from experienced teams, and contribute to creating seamless digital experiences.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="HARUN-AFRITH-FlowCV-Resume-20250709 (1).pdf" class="btn btn-primary" target="_blank"
+                            rel="noopener noreferrer">My Resume</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-img-container">
+                        <img src="pic1.jpeg" alt="Harun Afrith" class="hero-img">
+                        <div class="hero-img-overlay"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <a href="#about" class="scroll-down">
+                    <i data-lucide="chevron-down"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Learn more about my journey and passion for development</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text fade-in">
+                    <p class="about-description">
+                        Hi! I'm Harun Afrith, a passionate Front-End Developer with a strong focus on building
+                        responsive, user-friendly, and visually appealing websites. I specialize in turning ideas into
+                        interactive digital experiences using HTML, CSS, JavaScript, and modern front-end tools.
+                    </p>
+                    <p class="about-description">
+                        I enjoy crafting clean, accessible code and creating interfaces that not only look great but
+                        also offer smooth, intuitive user experiences. I follow mobile-first and performance-focused
+                        design principles to ensure websites perform seamlessly across all devices.
+                    </p>
+                    <p class="about-description">
+                        Always eager to learn and grow, I stay up-to-date with the latest trends in front-end
+                        development to deliver modern and scalable web solutions. My goal is to create engaging
+                        interfaces that bring real value to users and clients alike.
+                    </p>
+                </div>
+                <div class="about-image slide-in-right">
+                    <img src="pic2.jpeg" alt="About Harun" class="about-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Skills</h2>
+                <p class="section-subtitle">Technologies and tools I work with</p>
+            </div>
+            <div class="skills-content">
+                <div class="skills-categories">
+                    <div class="skill-category fade-in">
+                        <h3 class="category-title">
+                            <i data-lucide="code"></i>
+                            Frontend
+                        </h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">JavaScript</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">CSS/Sass</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">React</span>
+                                    <span class="skill-percentage">70%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="70"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category fade-in">
+                        <h3 class="category-title">
+                            <i data-lucide="server"></i>
+                            Backend
+                        </h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Node.js</span>
+                                    <span class="skill-percentage">70%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="70"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category fade-in">
+                        <h3 class="category-title">
+                            <i data-lucide="wrench"></i>
+                            Tools
+                        </h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Git</span>
+                                    <span class="skill-percentage">70%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="70"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">AWS</span>
+                                    <span class="skill-percentage">68%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-width="68"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Certifications</h2>
+                <p class="section-subtitle">Professional achievements and continuous learning</p>
+            </div>
+
+            <div class="certifications-grid">
+                <div class="certification-card scale-in">
+                    <div class="certification-image">
+                        <img src="java-oops-concept.jpg" alt="Oops In Java Certification">
+                        <div class="certification-overlay">
+                            <i data-lucide="award" class="certification-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="certification-content">
+                        <div class="certification-header">
+                            <h3 class="certification-title">Oops In Java</h3>
+                            <p class="certification-issuer">Great learning</p>
+                        </div>
+
+                        <div class="certification-date">
+                            <i data-lucide="calendar"></i>
+                            <span>August 2024</span>
+                        </div>
+
+                        <p class="certification-description">The course covered the core principles of OOP including
+                            encapsulation, inheritance, polymorphism, and abstraction, and demonstrated their
+                            application in real-world Java programming.</p>
+
+                        <div class="certification-tags">
+                            <span class="certification-tag">Java</span>
+                            <span class="certification-tag">Oops</span>
+                            <span class="certification-tag">Core Java</span>
+                        </div>
+
+                        <div class="certification-actions">
+                            <a href="oopsdownload.pdf" class="certification-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <span>View Credential</span>
+                                <i data-lucide="external-link"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="certification-card scale-in">
+                    <div class="certification-image">
+                        <img src="html pic.jpeg" alt="HTML Front-End">
+                        <div class="certification-overlay">
+                            <i data-lucide="award" class="certification-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="certification-content">
+                        <div class="certification-header">
+                            <h3 class="certification-title">HTML Front-End development</h3>
+                            <p class="certification-issuer">Great learning</p>
+                        </div>
+
+                        <div class="certification-date">
+                            <i data-lucide="calendar"></i>
+                            <span>August 2024</span>
+                        </div>
+
+                        <p class="certification-description"> The candidate gained hands-on experience in building
+                            modular Java applications using classes, objects,
+                            interfaces, constructors, and exception handling.</p>
+
+                        <div class="certification-tags">
+                            <span class="certification-tag">HTML5</span>
+                            <span class="certification-tag">websites layout</span>
+                            <span class="certification-tag">Static websites</span>
+                        </div>
+
+                        <div class="certification-actions">
+                            <a href="html doc.pdf" class="certification-link" target="_blank" rel="noopener noreferrer">
+                                <span>View Credential</span>
+                                <i data-lucide="external-link"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="certification-card scale-in">
+                    <div class="certification-image">
+                        <img src="css pic.jpg" alt="CSS front-end">
+                        <div class="certification-overlay">
+                            <i data-lucide="award" class="certification-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="certification-content">
+                        <div class="certification-header">
+                            <h3 class="certification-title">CSS Front-End development</h3>
+                            <p class="certification-issuer">Great learning</p>
+                        </div>
+
+                        <div class="certification-date">
+                            <i data-lucide="calendar"></i>
+                            <span>August 2024</span>
+                        </div>
+
+                        <p class="certification-description">The training covered essential concepts including
+                            selectors, properties, values, box model, positioning,
+                            flexbox, grid layout, media queries, animations, and responsive design.</p>
+
+                        <div class="certification-tags">
+                            <span class="certification-tag">CSS3 </span>
+                            <span class="certification-tag">Responsive Design</span>
+                            <span class="certification-tag">Flex box</span>
+                        </div>
+
+                        <div class="certification-actions">
+                            <a href="css pdf.pdf" class="certification-link" target="_blank" rel="noopener noreferrer">
+                                <span>View Credential</span>
+                                <i data-lucide="external-link"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="certification-card scale-in">
+                    <div class="certification-image">
+                        <img src="java pic.jpg" alt="Java Programming">
+                        <div class="certification-overlay">
+                            <i data-lucide="award" class="certification-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="certification-content">
+                        <div class="certification-header">
+                            <h3 class="certification-title">Java Programming</h3>
+                            <p class="certification-issuer">Great learning</p>
+                        </div>
+
+                        <div class="certification-date">
+                            <i data-lucide="calendar"></i>
+                            <span>August 2024</span>
+                        </div>
+
+                        <p class="certification-description"> The candidate gained hands-on experience with variables,
+                            data types, control structures, arrays,
+                            methods, classes, objects, inheritance, polymorphism, interfaces, exception handling, and
+                            file I/O..</p>
+
+                        <div class="certification-tags">
+                            <span class="certification-tag">JAVA </span>
+                            <span class="certification-tag">Backend development</span>
+                            <span class="certification-tag">Software development</span>
+                        </div>
+
+                        <div class="certification-actions">
+                            <a href="java pdf.pdf" class="certification-link" target="_blank" rel="noopener noreferrer">
+                                <span>View Credential</span>
+                                <i data-lucide="external-link"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="certification-card scale-in">
+                    <div class="certification-image">
+                        <img src="script pic.png" alt="JavaScript Programming">
+                        <div class="certification-overlay">
+                            <i data-lucide="award" class="certification-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="certification-content">
+                        <div class="certification-header">
+                            <h3 class="certification-title">JavaScript Front-End development</h3>
+                            <p class="certification-issuer">Great learning</p>
+                        </div>
+
+                        <div class="certification-date">
+                            <i data-lucide="calendar"></i>
+                            <span>November 2024</span>
+                        </div>
+
+                        <p class="certification-description"> The course provided a thorough understanding of JavaScript
+                            fundamentals,
+                            including its syntax, core features, and how it interacts with HTML and CSS to create
+                            dynamic web content.</p>
+
+                        <div class="certification-tags">
+                            <span class="certification-tag">JavaScript </span>
+                            <span class="certification-tag">ES6</span>
+                            <span class="certification-tag">Web development</span>
+                        </div>
+
+                        <div class="certification-actions">
+                            <a href="script pdf.pdf" class="certification-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <span>View Credential</span>
+                                <i data-lucide="external-link"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="certification-card scale-in">
+                    <div class="certification-image">
+                        <img src="nlc pic.jpg" alt="Web development Intern">
+                        <div class="certification-overlay">
+                            <i data-lucide="award" class="certification-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="certification-content">
+                        <div class="certification-header">
+                            <h3 class="certification-title">Web development</h3>
+                            <p class="certification-issuer">NLC India Limited</p>
+                        </div>
+
+                        <div class="certification-date">
+                            <i data-lucide="calendar"></i>
+                            <span>March 2024</span>
+                        </div>
+
+                        <p class="certification-description">The course provided in-depth training in developing dynamic
+                            and data-driven websites using <strong>PHP</strong> as the server-side scripting language.
+                            The candidate gained hands-on experience in building full-featured web applications by
+                            learning how to
+                            integrate PHP with HTML, CSS, and JavaScript, and work with MySQL databases.</p>
+
+                        <div class="certification-tags">
+                            <span class="certification-tag">PHP</span>
+                            <span class="certification-tag">DataBase</span>
+                            <span class="certification-tag">MySQLPhp</span>
+                        </div>
+
+                        <div class="certification-actions">
+                            <a href="NLC Certificate.pdf" class="certification-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <span>View Credential</span>
+                                <i data-lucide="external-link"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="certification-card scale-in">
+                    <div class="certification-image">
+                        <img src="cyber pic.jpg" alt="Cyber Security">
+                        <div class="certification-overlay">
+                            <i data-lucide="award" class="certification-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="certification-content">
+                        <div class="certification-header">
+                            <h3 class="certification-title"> Continuous Integration and Delivery - DevOps</h3>
+                            <p class="certification-issuer">Infosys|Springboard</p>
+                        </div>
+
+                        <div class="certification-date">
+                            <i data-lucide="calendar"></i>
+                            <span>November 2024</span>
+                        </div>
+
+                        <p class="certification-description"> This is to certify that the candidate has successfully
+                            completed the course titled
+                            <strong>Continuous Integration and Delivery – DevOps</strong>. The course focused on
+                            implementing
+                            modern DevOps practices to streamline software development, testing, and deployment through
+                            automation.
+                        </p>
+
+                        <div class="certification-tags">
+                            <span class="certification-tag">DevOps</span>
+                            <span class="certification-tag">CICD</span>
+                            <span class="certification-tag">Docker</span>
+                        </div>
+
+                        <div class="certification-actions">
+                            <a href="cyber pdf.pdf" class="certification-link" target="_blank"
+                                rel="noopener noreferrer">
+                                <span>View Credential</span>
+                                <i data-lucide="external-link"></i>
+                            </a>
+                        </div>
+                    </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Portfolio</h2>
+                <p class="section-subtitle">Recent projects I've worked on</p>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item scale-in" data-category="web">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="E-commerce Platform">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>E-commerce Platform</h3>
+                                <p>Front-End e-commerce solution with Modernshop</p>
+                                <div class="portfolio-links">
+                                    <a href="C:\Users\harun\OneDrive\Desktop\e-com project-1\index.html"
+                                        class="portfolio-link">
+                                        <i data-lucide="external-link"></i>
+                                    </a>
+                                    <a href="https://github.com/Afrith16/mordernshopproject1.git"
+                                        class="portfolio-link">
+                                        <i data-lucide="github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>E-commerce Platform</h3>
+                        <p>Front-End e-commerce solution with Modernshop</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item scale-in" data-category="mobile">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/442576/pexels-photo-442576.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="Game Vault App">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Game Vault App</h3>
+                                <p>Secure and user-friendly Game Vault solution</p>
+                                <div class="portfolio-links">
+                                    <a href="C:\Users\harun\OneDrive\Desktop\e-com project-2\index.html"
+                                        class="portfolio-link">
+                                        <i data-lucide="external-link"></i>
+                                    </a>
+                                    <a href="https://github.com/Afrith16/gamevaultproject2.git" class="portfolio-link">
+                                        <i data-lucide="github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>Game Vault App</h3>
+                        <p>Secure and user-friendly Game Vault solution</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item scale-in" data-category="web">
+                    <div class="portfolio-image">
+                        <img src="https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=400"
+                            alt="EliteShop Application">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>EliteShop Application</h3>
+                                <p>A modern e-commerce platform built for performance and scalability</p>
+                                <div class="portfolio-links">
+                                    <a href="C:\Users\harun\OneDrive\Desktop\e-com project-3\index.html"
+                                        class="portfolio-link">
+                                        <i data-lucide="external-link"></i>
+                                    </a>
+                                    <a href="https://github.com/Afrith16/eliteshopproject3.git" class="portfolio-link">
+                                        <i data-lucide="github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3>EliteShop Application</h3>
+                        <p>A modern e-commerce platform built for performance and scalability</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's work together on your next project</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info slide-in-left">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="https://mail.google.com/mail/u/0/#inbox" style="text-decoration: none; color: white;">harunafrith1@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <a style="color: white; text-decoration: none;">+91 9363134894</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <a href="https://maps.app.goo.gl/hBCJ888Rtae5TSEj9" style="text-decoration: none; color: white;">Neyveli Cuddalore, Tamilnadu</a>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/Afrith16/mordernshopproject1#" class="social-link">
+                            <i data-lucide="github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/harun-afrith-60686324a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="https://x.com/afrith_harun5?t=ihakxIJ2Tyn80qKvswHv5w&s=09" class="social-link">
+                            <i data-lucide="twitter"></i>
+                        </a>
+                        <a href="https://www.instagram.com/harun.afrith.k?igsh=MTk1dmxxcWVoYTd0bQ==" class="social-link">
+                            <i data-lucide="instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form slide-in-right" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <span class="form-error" id="name-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <span class="form-error" id="email-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        <span class="form-error" id="subject-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <span class="form-error" id="message-error"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span class="btn-text">Send Message</span>
+                        <i data-lucide="send" class="btn-icon"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Harun Afrith. All Rights Reserved.</p>
+                <p>Built With ❤️ using HTML CSS & JAVASCRIPT</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scroll-to-top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
